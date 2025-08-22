@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoOnline: A Strategic Video Roadmap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Energetic & Playful -->
+    <!-- Application Structure Plan: The infographic is structured as a top-to-bottom narrative scroll, guiding the user from the high-level problem and opportunity to the detailed strategic solution and its projected impact. The flow is: 1) Hook/Executive Summary, 2) The Opportunity (Current State), 3) Competitive Landscape, 4) Audience Deep Dive, 5) The Strategic Solution (Pillars), 6) The Execution Plan (Roadmap), and 7) The Projected ROI. This linear storytelling approach was chosen to make the complex strategy easy to follow and persuasive for an executive audience. -->
+    <!-- Visualization & Content Choices: 
+        - The Video Deficit: Data (Competitor vs. EcoOnline subscribers) -> Goal (Inform/Compare) -> Viz (Large Stat Callouts + Bar Chart) -> Justification (High-impact numbers grab attention, while the bar chart provides clear visual comparison of the market gap) -> Library (Chart.js).
+        - Audience Personas: Data (Pain points for Samantha & David) -> Goal (Organize) -> Viz (Two-column styled HTML cards) -> Justification (Clearly separates the two distinct personas for easy comparison of their needs and motivations) -> Method (HTML/Tailwind).
+        - Three-Pillar Strategy: Data (Educate, Demonstrate, Lead) -> Goal (Organize/Inform) -> Viz (Flow-chart like structured HTML) -> Justification (Visually represents the content funnel from top to bottom, making the strategic flow intuitive) -> Method (HTML/Tailwind).
+        - Quarterly ROI Targets: Data (KPI targets) -> Goal (Inform) -> Viz (Styled HTML Table) -> Justification (A table provides a clear, detailed view of the KPIs, targets, and goals for executive review) -> Method (HTML/Tailwind).
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+    </style>
+</head>
+<body class="text-[#1A202C]">
+
+    <div class="max-w-5xl mx-auto p-4 sm:p-8">
+
+        <!-- Header Section -->
+        <header class="text-center mb-16">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-[#00A0B0]">A Strategic Video Roadmap for EcoOnline</h1>
+            <p class="mt-4 text-lg sm:text-xl text-[#6A7B8D]">Transforming the company's video presence into a market-leading force.</p>
+        </header>
+
+        <!-- The Opportunity Section -->
+        <section class="mb-20">
+            <div class="text-center bg-white p-8 rounded-2xl shadow-lg">
+                <h2 class="text-3xl font-bold text-[#EB6841] mb-4">The Opportunity Ahead</h2>
+                <p class="text-lg text-[#6A7B8D] max-w-3xl mx-auto">Analysis shows a clear gap between EcoOnline's video presence and that of key competitors. This is a big opportunity to connect with an audience that's actively looking for help and to build a stronger brand online.</p>
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-left">
+                        <h3 class="text-2xl font-bold text-[#1A202C]">Combined YouTube Subscribers</h3>
+                        <div class="my-4">
+                            <p class="text-6xl font-extrabold text-[#EB6841]">168</p>
+                            <p class="font-semibold text-[#6A7B8D]">EcoOnline Total (Fragmented)</p>
+                        </div>
+                        <div class="my-4">
+                            <p class="text-6xl font-extrabold text-[#00A0B0]">8,000+</p>
+                            <p class="font-semibold text-[#6A7B8D]">Top 4 Competitors</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="chart-container">
+                            <canvas id="competitorSubscribersChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                 <div class="mt-8 text-left border-t pt-6">
+                    <h3 class="text-xl font-bold text-center text-[#1A202C] mb-4">SWOT Analysis: The Path Forward</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-bold text-lg text-green-600">Strengths</h4>
+                            <p class="text-sm text-gray-600">Deep in-house subject matter expertise and a library of existing webinar content ready for repurposing.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-red-600">Weaknesses</h4>
+                            <p class="text-sm text-gray-600">Split channels and product-focused content lead to low brand visibility on key platforms like YouTube.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-blue-600">Opportunities</h4>
+                            <p class="text-sm text-gray-600">A large, unmet need for practical, problem-solving content for EHS managers creates an opportunity to become the go-to educational resource.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-yellow-600">Threats</h4>
+                            <p class="text-sm text-gray-600">Competitors are already building a loyal audience. If the company doesn't act, it risks falling further behind.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audience Personas Section -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center text-[#1A202C] mb-8">Connecting with the EcoOnline Audience</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-[#00A0B0]">
+                    <h3 class="text-2xl font-bold text-[#00A0B0]">"Samantha, the Safety Manager"</h3>
+                    <p class="font-semibold text-gray-500 mb-4">The Hands-On Practitioner</p>
+                    <p class="mb-4 text-gray-700">Highly skilled but perpetually overworked, Samantha is drowning in paperwork and struggles with employee engagement. She needs practical, time-saving solutions to her immediate problems.</p>
+                    <ul class="space-y-3 mt-4">
+                        <li class="flex items-start"><span class="text-[#00A0B0] font-bold mr-3 mt-1">●</span><div><strong class="text-gray-800">Key Pain Point:</strong> Administrative overload from manual, paper-based compliance and audit processes.</div></li>
+                        <li class="flex items-start"><span class="text-[#00A0B0] font-bold mr-3 mt-1">●</span><div><strong class="text-gray-800">Video Content Need:</strong> Short, digestible "how-to" videos, best practices, and practical guides that solve a specific problem in under 5 minutes.</div></li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-[#EDC951]">
+                    <h3 class="text-2xl font-bold text-[#EDC951]">"David, the Director"</h3>
+                    <p class="font-semibold text-gray-500 mb-4">The Executive Budget Holder</p>
+                    <p class="mb-4 text-gray-700">Focused on ROI, operational efficiency, and enterprise-level risk, David needs to see a clear business case and understand the strategic impact of any investment.</p>
+                     <ul class="space-y-3 mt-4">
+                        <li class="flex items-start"><span class="text-[#EDC951] font-bold mr-3 mt-1">●</span><div><strong class="text-gray-800">Key Pain Point:</strong> Navigating complex ESG regulations and a lack of unified, real-time visibility into organizational risk.</div></li>
+                        <li class="flex items-start"><span class="text-[#EDC951] font-bold mr-3 mt-1">●</span><div><strong class="text-gray-800">Video Content Need:</strong> High-level expert interviews, market trend analysis, and ROI-focused case studies that demonstrate clear business value.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Three-Pillar Strategy Section -->
+        <section class="mb-20 text-center">
+            <h2 class="text-3xl font-bold text-[#1A202C] mb-2">The Mission: Become the Industry's Most Trusted Resource</h2>
+            <p class="text-lg text-[#6A7B8D] max-w-3xl mx-auto mb-10">The plan is to shift from selling software to educating the market. This three-pillar strategy builds trust with customers and turns the company's slogan—"experts you can ask, data you can trust"—into a real content plan.</p>
+            <div class="space-y-8">
+                <!-- Pillar 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <span class="text-sm font-bold text-white bg-[#00A0B0] px-3 py-1 rounded-full">PILLAR 1: TOP OF FUNNEL</span>
+                    <h3 class="text-2xl font-bold mt-4">Educate & Empower</h3>
+                    <p class="mt-2 text-[#6A7B8D]">Attract "Samantha" by solving her most pressing problems with practical, SEO-driven "how-to" content. This builds brand awareness and establishes foundational trust by being genuinely helpful.</p>
+                    <p class="mt-3 font-semibold text-sm text-gray-600">Example: "A 5-Step Guide to Flawless OSHA Recordkeeping"</p>
+                </div>
+                <div class="text-center text-3xl font-extrabold text-gray-300">▼</div>
+                <!-- Pillar 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <span class="text-sm font-bold text-white bg-[#EB6841] px-3 py-1 rounded-full">PILLAR 2: MIDDLE OF FUNNEL</span>
+                    <h3 class="text-2xl font-bold mt-4">Demonstrate & Differentiate</h3>
+                    <p class="mt-2 text-[#6A7B8D]">Nurture the audience by showing how the platform uniquely solves their problems with customer stories and scenario-based demos. The focus is on tangible value and outcomes, not just features.</p>
+                    <p class="mt-3 font-semibold text-sm text-gray-600">Example: "Customer Spotlight: How Valvoline Centralized Chemical Safety"</p>
+                </div>
+                <div class="text-center text-3xl font-extrabold text-gray-300">▼</div>
+                <!-- Pillar 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <span class="text-sm font-bold text-white bg-[#EDC951] px-3 py-1 rounded-full">PILLAR 3: C-SUITE FOCUS</span>
+                    <h3 class="text-2xl font-bold mt-4">Lead & Inspire</h3>
+                    <p class="mt-2 text-[#6A7B8D]">Engage "David" by establishing EcoOnline as a high-level thought leader with executive interviews, proprietary research, and analysis of market trends.</p>
+                    <p class="mt-3 font-semibold text-sm text-gray-600">Example: "The ROI of Safety: A C-Suite Roundtable Discussion"</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmap & ROI Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-[#1A202C] mb-8">Roadmap & Measuring Success</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <h3 class="text-2xl font-bold text-center mb-6">The Dual-Platform Execution Plan</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div>
+                        <p class="text-5xl">▶️</p>
+                        <h4 class="text-xl font-bold mt-2">YouTube: The Discovery Engine</h4>
+                        <p class="mt-2 text-[#6A7B8D]">Maximize organic reach and build a subscriber base through rigorous SEO, compelling thumbnails, and value-driven content that answers the questions the audience is asking.</p>
+                    </div>
+                    <div>
+                        <p class="text-5xl">🎯</p>
+                        <h4 class="text-xl font-bold mt-2">Wistia/Vidyard: The Conversion Engine</h4>
+                        <p class="mt-2 text-[#6A7B8D]">Convert website traffic into qualified leads using in-video forms, CRM integration, and advanced analytics that provide actionable intelligence to the sales team.</p>
+                    </div>
+                </div>
+                <hr class="my-8 border-gray-200">
+                <h3 class="text-2xl font-bold text-center mb-8">Quarterly Video ROI Dashboard</h3>
+                <p class="text-center text-[#6A7B8D] max-w-2xl mx-auto mb-6">Success will be measured not in views, but in tangible business impact. This dashboard connects top-of-funnel awareness to bottom-funnel revenue outcomes.</p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-2 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">KPI</th>
+                                <th class="px-4 py-2 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Q1 Target</th>
+                                <th class="px-4 py-2 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Source</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr class="bg-blue-50">
+                                <td colspan="3" class="px-4 py-2 font-semibold text-blue-800 text-sm">Awareness (YouTube)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2">Total Watch Time (Hours)</td>
+                                <td class="px-4 py-2 font-semibold">500</td>
+                                <td class="px-4 py-2 text-gray-500">YouTube Analytics</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2">New Subscribers</td>
+                                <td class="px-4 py-2 font-semibold">250</td>
+                                <td class="px-4 py-2 text-gray-500">YouTube Analytics</td>
+                            </tr>
+                             <tr class="bg-red-50">
+                                <td colspan="3" class="px-4 py-2 font-semibold text-red-800 text-sm">Business Impact (Website & CRM)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2">Leads from Video</td>
+                                <td class="px-4 py-2 font-semibold">50</td>
+                                <td class="px-4 py-2 text-gray-500">Wistia / CRM</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2">Video-Influenced Pipeline</td>
+                                <td class="px-4 py-2 font-semibold">$250,000</td>
+                                <td class="px-4 py-2 text-gray-500">CRM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Action Plan Section -->
+        <section class="mb-16">
+             <h2 class="text-3xl font-bold text-center text-[#1A202C] mb-8">Immediate Action Plan: The First 30 Days</h2>
+             <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Week 1 -->
+                    <div class="border-t-4 border-[#00A0B0] pt-4">
+                        <h3 class="font-bold text-xl text-[#00A0B0]">Week 1: Foundation</h3>
+                        <ul class="mt-4 space-y-3 text-gray-700">
+                            <li class="flex"><span class="mr-2">✔️</span>Secure stakeholder buy-in for the strategic roadmap.</li>
+                            <li class="flex"><span class="mr-2">✔️</span>Initiate the consolidation of the two YouTube channels.</li>
+                             <li class="flex"><span class="mr-2">✔️</span>Gain full admin access to all required platforms.</li>
+                        </ul>
+                    </div>
+                    <!-- Week 2 -->
+                     <div class="border-t-4 border-[#EB6841] pt-4">
+                        <h3 class="font-bold text-xl text-[#EB6841]">Week 2: Audit & Pilot</h3>
+                        <ul class="mt-4 space-y-3 text-gray-700">
+                            <li class="flex"><span class="mr-2">✔️</span>Complete audit and categorization of all existing video assets.</li>
+                            <li class="flex"><span class="mr-2">✔️</span>Begin formal evaluation of Wistia vs. Vidyard platforms.</li>
+                             <li class="flex"><span class="mr-2">✔️</span>Launch a pilot project by repurposing a webinar into short clips.</li>
+                        </ul>
+                    </div>
+                    <!-- Weeks 3-4 -->
+                     <div class="border-t-4 border-[#EDC951] pt-4">
+                        <h3 class="font-bold text-xl text-[#EDC951]">Weeks 3-4: Create & Relaunch</h3>
+                        <ul class="mt-4 space-y-3 text-gray-700">
+                            <li class="flex"><span class="mr-2">✔️</span>Produce the first new video from the "Educate" pillar.</li>
+                            <li class="flex"><span class="mr-2">✔️</span>Design new, professional branding for the unified YouTube channel.</li>
+                             <li class="flex"><span class="mr-2">✔️</span>Finalize the migration plan and schedule the official channel relaunch.</li>
+                        </ul>
+                    </div>
+                </div>
+             </div>
+        </section>
+        
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const wrapText = (text, maxLen = 16) => {
+                if (typeof text !== 'string' || text.length <= maxLen) {
+                    return text;
+                }
+                const words = text.split(' ');
+                let lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + ' ' + word).trim().length > maxLen) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                });
+                lines.push(currentLine.trim());
+                return lines.filter(line => line);
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                return Array.isArray(label) ? label.join(' ') : label;
+            };
+
+            // Competitor Subscribers Chart
+            const ctxCompetitors = document.getElementById('competitorSubscribersChart').getContext('2d');
+            new Chart(ctxCompetitors, {
+                type: 'bar',
+                data: {
+                    labels: ['Workiva', 'Diligent', 'Cority', 'VelocityEHS', 'EcoOnline'],
+                    datasets: [{
+                        label: 'YouTube Subscribers',
+                        data: [4400, 3200, 418, 250, 74],
+                        backgroundColor: ['#00A0B0', '#6A7B8D', '#EDC951', '#EB6841', '#CC333F'],
+                        borderRadius: 8,
+                        borderSkipped: false,
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            grid: { display: false },
+                            ticks: {
+                                callback: function(value) {
+                                    if (value >= 1000) return (value / 1000) + 'k';
+                                    return value;
+                                }
+                            }
+                        },
+                        y: {
+                            grid: { display: false }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: { title: tooltipTitleCallback }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
